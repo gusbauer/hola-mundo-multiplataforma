@@ -1,32 +1,34 @@
-import { SafeAreaView, View, Text, StyleSheet } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 
 export default function App() {
   return (
-    <SafeAreaView style={styles.container}>
+    <View style={styles.container}>
       <View style={styles.navbar}>
-        <Text style={styles.tituloNavbar}>Mi primera aplicación</Text>
+        <Text style={styles.titulo}>Mi primera aplicación</Text>
       </View>
 
       <View style={styles.contenido}>
         <Text style={styles.texto}>Hola Mundo desde React Native</Text>
       </View>
-    </SafeAreaView>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    backgroundColor: "white",
   },
 
   navbar: {
-    backgroundColor: "#2196F3",
+    backgroundColor: "blue",
     padding: 20,
   },
 
-  tituloNavbar: {
+  titulo: {
     color: "white",
     fontSize: 22,
+    fontWeight: "bold",
   },
 
   contenido: {
@@ -36,6 +38,7 @@ const styles = StyleSheet.create({
   },
 
   texto: {
+    color: "black",
     fontSize: 25,
     fontWeight: "bold",
   },
