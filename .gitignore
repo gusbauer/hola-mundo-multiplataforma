@@ -1,0 +1,9 @@
+@"
+**/node_modules/
+**/.dart_tool/
+**/build/
+**/.gradle/
+**/.idea/
+**/Pods/
+.DS_Store
+"@ | Set-Content .gitignore
